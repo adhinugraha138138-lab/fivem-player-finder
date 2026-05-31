@@ -1,0 +1,14 @@
+{
+  "name": "fivem-player-finder",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "axios": "^1.9.0",
+    "better-sqlite3": "^11.0.0",
+    "discord.js": "^14.21.0"
+  }
+}
